@@ -1,4 +1,4 @@
-![Logo](banner.jpg)
+![Logo](images/banner.jpg)
 
 # HELLO AND WELCOME TO MY GITHUB
 
